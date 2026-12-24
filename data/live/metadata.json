@@ -1,12 +1,12 @@
 {
   "provider": "NBA.com",
   "season": "2026-27",
-  "updated_at": "2026-12-22T09:06:59+00:00",
-  "games_through": "2026-12-21",
+  "updated_at": "2026-12-24T08:52:48+00:00",
+  "games_through": "2026-12-23",
   "provisional": true,
   "minimum_games": 3,
   "minimum_shots": 15,
-  "source_player_rows": 501,
-  "source_shot_rows": 75935,
-  "eligible_players": 428
+  "source_player_rows": 504,
+  "source_shot_rows": 79002,
+  "eligible_players": 430
 }
